@@ -50,9 +50,8 @@ For example: A :- E, F, G  can be writing as --> (A :- A`), (A` :- E, F, G)
 ![](https://github.com/bits-mayank/KBANN/blob/master/2.jpg)
 
 **Fig. 2** Step 1[1]
+
 _Step 2_. Map the rule hierarchical structure directly to the neural network.
-
-
 ![](https://github.com/bits-mayank/KBANN/blob/master/3.jpg)
 
 
