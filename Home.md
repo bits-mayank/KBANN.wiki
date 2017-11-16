@@ -40,6 +40,7 @@ Below are the mappings:
 The rules which need to be translated to KBANN neural networks are horn clauses having constraints like the rules must be propositional, acyclic and hierarchically structured.
 
 Rule-to-network algorithm steps:
+
 _Step 1_. Rewrite rules so that disjuncts are expressed as a set of rules that each have only one antecedent. Here in figure 3, dotted line represents the negated antecedents and solid line un-negated antecedents. Antecedents are connected by arcs which represents cojuncts i.e. AND/OR trees.
 
 For example: A :- E, F, G  can be writing as --> (A :- A`), (A` :- E, F, G)
