@@ -53,11 +53,12 @@ For example: A :- E, F, G  can be writing as --> (A :- A`), (A` :- E, F, G)
 
 _Step 2_. Map the rule hierarchical structure directly to the neural network.
 ![](https://github.com/bits-mayank/KBANN/blob/master/3.jpg)
+
 **Fig. 3** Step 2[1]
 
 _Step 3_. Figure 3 represents labelling the units to their “level.”
+![](https://github.com/bits-mayank/KBANN/blob/master/4.jpg)
 
-https://github.com/bits-mayank/KBANN/blob/master/4.jpg
 **Fig. 4** Step 3 [1]
 
 _Step 4_. Add hidden units to learn derived features not specified in the initial rule or specific instruction from a user (optional).
