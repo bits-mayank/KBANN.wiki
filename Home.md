@@ -19,5 +19,5 @@ Both these above mentioned teaching methods have flaws which do not encourage th
 ## KBANN algorithm:
 Brief idea: As presented using the figure 1, in this algorithm symbolic rules or hand-built classifiers are inserted into a neural network. Then the network is more tuned using standard learning algorithm like (back propagation) using various training examples. This more tuned or refined neural network works with better accurate classifier. This algorithm is nothing but a hybrid approach.
 Below is a block diagram of knowledge based artificial neural network algorithm.
-
+![](https://github.com/bits-mayank/KBANN/blob/master/1.jpg)
 
