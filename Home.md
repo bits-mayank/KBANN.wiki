@@ -21,3 +21,7 @@ Brief idea: As presented using the figure 1, in this algorithm symbolic rules or
 Below is a block diagram of knowledge based artificial neural network algorithm.
 ![](https://github.com/bits-mayank/KBANN/blob/master/1.jpg)
 
+In this algorithm, feed forward neural network is used with logistic activation function. 
+As presented in figure 1, there are majorly two components/algorithm in the KBANN i.e. 
+1)	rules-to-network translator 
+2)	a refiner
