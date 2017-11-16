@@ -52,6 +52,7 @@ For example: A :- E, F, G  can be writing as --> (A :- A`), (A` :- E, F, G)
 **Fig. 2** Step 1[1]
 
 _Step 2_. Map the rule hierarchical structure directly to the neural network.
+
 ![](https://github.com/bits-mayank/KBANN/blob/master/3.jpg)
 
 **Fig. 3** Step 2[1]
@@ -69,6 +70,7 @@ _Step 5._ Add units for known input features that are not referenced in the rule
 _Step 6_. Add links between all units that are separated by a level.
 
 _Step 7_. Perturb the network by adding near-zero random numbers to all link weights and biases.
+
 ![](https://github.com/bits-mayank/KBANN/blob/master/567jpg.jpg)
 
 **Fig. 5** Step 4-5-6[1]
@@ -78,6 +80,7 @@ Rule-to-network translator sets the weight & bias of units for significant activ
 * For positive antecedents +w
 * For negative antecedents –w
 * Bias as (P-1/2)*w, where P is the no. +ve antecedents on a rule.
+____
 In the example mentioned in figure 5, the +ve antecedents have weights set as w and –ve antecedents sets the weight as –w and bias is set to (3-1/2)*w = 5w/2. If B, C, D has activation approximately equal to one and E approximately equal to zero then unit A will get activated since the threshold for activation of A unit is 5w/2 and we get a total of 3w. So unit encoding conjunction rules will get active when all +ve weighted links carry a signal near 1 and all –ve weighted links get the signal near zero.
 In case of disjunctive rules, first we need to rewrite the rules as multiple rules with the same consequent and second the weights need to be set as w. Also, the bias need to be set as (½)w.
 
@@ -88,6 +91,66 @@ In case of disjunctive rules, first we need to rewrite the rules as multiple rul
 **A refiner algorithm**:  In this part, the neural network is trained/refined using examples and learning algorithms like back propagation. After this refinement, the trained network model works more accurate than other machine learning algorithms.
 
 Using back propagation algorithm for refinement of KBANN neural network creates some issue as they start with confident answers i.e. output units have either activation near zero or one. In this case, the changes to network will be very less regardless of the correctness of the answer which makes very difficult for a neural network to correct the aspects which cause the errors. KBANN uses cross entropy error function as mentioned below:
+
+![](https://github.com/bits-mayank/KBANN/blob/master/Error.jpg)
+
+Along with error function, another term called regularization (penalizing the network for making changes in the original domain theory) is added. It tries to encourage the network to make the original weights remain unchanged. Below is the equation for regularizer:
+
+![](https://github.com/bits-mayank/KBANN/blob/master/Regu.jpg)
+
+Here ![](https://github.com/bits-mayank/KBANN/blob/master/lambda.jpg) controls the ability of network to learn the training set and distance from the initial rules.
+
+**KBANN example**: Let us take an example to understand the working of KBANN algorithm.
+
+![](https://github.com/bits-mayank/KBANN/blob/master/ex1.jpg)
+
+**Fig 7**. Showing domain theory and training example[3]
+
+In this example, domain theory is given as set of rules and various training examples are given to classify the object as cup and non-cups. In BottomlsFlat feature, there are 4 ‘x’ in cups and 4 ‘x’ is non-cups then it will be considered as Cups because for this attribute under cups category there 4 out of 4 ‘x’ present and in non-cups category, there are 4 out of 6 ‘x’ present.
+
+Step1: Rewriting of rule is not needed as there is disjuncts present in the set of rules. Rewriting is done in such a way to form the hierarchical structure so that rule can be easily transformed to neural network.
+
+Step2: In figure 7, rules are mapped
+to neural network. For example, Cup node is connected to Stable node, Liftable node and OpenVessel. Stable node is connected to BottomlsFlat input feature and so on..
+
+![](https://github.com/bits-mayank/KBANN/blob/master/ex2.jpg)
+
+**Fig 8**. Showing build neural network using KBANN[3]
+
+Step3: Numbering can be done for units by their level, if needed.
+
+Step4: Hidden units are not required in this example so not added.
+
+Step5: Various input features are shown in figure 7 taken from training example (like Light, Expensive, HasHandle etc..). It is important to add these input features to correctly learning the concept as rule are not perfectly correct.
+
+Step6: Links are added to the nodes at level n-1 to n levels shown in fig.7
+
+Steps7: Weights are given as ‘+w’ to positive antecedents and ‘-w’ to negative antecedents and bias is given as (P-1/2)w. In figure 7, various types of line shows different weight configuration in neural network.
+
+
+**Applications area:**
+KBANN has been applied in many areas such as it used in predicting the properties of alpha + beta titanium alloys [2]. In this paper, author has used knowledge based artificial neural network to predict tensile strength, yield strength, beta transus, specific heat capacity and density of titanium alloys. The neural network modelled has 10 nodes in one hidden layer and sigmoid function is used. It has also been used in medical area as a classifier for pulmonary embolism diagnosis. In this work, author has compared KBANN with other emperical learning algorithms such naive Bayes, Bayesian Belief Network, C4.5 decision tree algorithm, multilayer perceptron,  boosting & bagging. KBANN found to perform better[4]. In the paper [5], the author has used KBANN algorithm for microwave components.
+
+
+
+**References:**
+1.	Geoffrey G. Towell, Jude W. Shavlik,"Knowledge-Based Artificial Neural Networks", Appears in Artificial Intelligence, volume 69 or 70.Submitted 1/92, Final pre-publication revisions 8/94
+
+2.	P. S. Noori Banu* and S. Devaki Rani, "Knowledge-based artificial neural network model to predict the properties of alpha+ beta titanium alloys", Journal of Mechanical Science and Technology 30 (8) (2016) 3625~3631
+
+3.	http://jmvidal.cse.sc.edu/talks/indanalytical/kbannexample.xml?style=White
+
+4.	G. Serpen∗, D.K. Tekkedil, M. Orra,"Aknowledge-based artificial neural network classifier for pulmonary embolism diagnosis", Elsevier Computers in Biology and Medicine 38 (2008) 204 – 220
+
+5.	P.M. Watson, K.C. Gupta, and R.L. Mahajan,"Development of Knowledge Based Artificial Neural Network Models for Microwave Components", IEEE MTT-S Digest, 1998
+
+
+
+
+
+
+
+
 
 
 
