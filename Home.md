@@ -20,7 +20,6 @@ Both these above mentioned teaching methods have flaws which do not encourage th
 Brief idea: As presented using the figure 1, in this algorithm symbolic rules or hand-built classifiers are inserted into a neural network. Then the network is more tuned using standard learning algorithm like (back propagation) using various training examples. This more tuned or refined neural network works with better accurate classifier. This algorithm is nothing but a hybrid approach.
 Below is a block diagram of knowledge based artificial neural network algorithm.
 ![](https://github.com/bits-mayank/KBANN/blob/master/1.jpg)
-
 **Fig. 1**: Flow diagram for KBANN algorithm[1]
 
 In this algorithm, feed forward neural network is used with logistic activation function. 
@@ -48,6 +47,5 @@ _Step 1_. Rewrite rules so that disjuncts are expressed as a set of rules that e
 
 For example: A :- E, F, G  can be writing as --> (A :- A`), (A` :- E, F, G)
 ![](https://github.com/bits-mayank/KBANN/blob/master/2.jpg)
-
 **Fig. 2** Step 1[1]
 
