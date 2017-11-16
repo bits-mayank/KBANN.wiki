@@ -56,6 +56,7 @@ _Step 2_. Map the rule hierarchical structure directly to the neural network.
 **Fig. 3** Step 2[1]
 
 _Step 3_. Figure 3 represents labelling the units to their “level.”
+
 https://github.com/bits-mayank/KBANN/blob/master/4.jpg
 **Fig. 4** Step 3 [1]
 
@@ -67,6 +68,7 @@ _Step 6_. Add links between all units that are separated by a level.
 
 _Step 7_. Perturb the network by adding near-zero random numbers to all link weights and biases.
 ![](https://github.com/bits-mayank/KBANN/blob/master/567jpg.jpg)
+
 **Fig. 5** Step 4-5-6[1]
 
 Rule-to-network translator sets the weight & bias of units for significant activation (near one or near zero) based on the deduction on domain knowledge. 
@@ -76,8 +78,11 @@ Rule-to-network translator sets the weight & bias of units for significant activ
 * Bias as (P-1/2)*w, where P is the no. +ve antecedents on a rule.
 In the example mentioned in figure 5, the +ve antecedents have weights set as w and –ve antecedents sets the weight as –w and bias is set to (3-1/2)*w = 5w/2. If B, C, D has activation approximately equal to one and E approximately equal to zero then unit A will get activated since the threshold for activation of A unit is 5w/2 and we get a total of 3w. So unit encoding conjunction rules will get active when all +ve weighted links carry a signal near 1 and all –ve weighted links get the signal near zero.
 In case of disjunctive rules, first we need to rewrite the rules as multiple rules with the same consequent and second the weights need to be set as w. Also, the bias need to be set as (½)w.
+
 https://github.com/bits-mayank/KBANN/blob/master/80.jpg
+
 **Fig. 6** Conjunctive to neural network translation[1]
+
 **A refiner algorithm**:  In this part, the neural network is trained/refined using examples and learning algorithms like back propagation. After this refinement, the trained network model works more accurate than other machine learning algorithms.
 
 Using back propagation algorithm for refinement of KBANN neural network creates some issue as they start with confident answers i.e. output units have either activation near zero or one. In this case, the changes to network will be very less regardless of the correctness of the answer which makes very difficult for a neural network to correct the aspects which cause the errors. KBANN uses cross entropy error function as mentioned below:
