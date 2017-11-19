@@ -110,7 +110,7 @@ In this example, domain theory is given as set of rules and various training exa
 
 Step1: Rewriting of rule is not needed as there is disjuncts present in the set of rules. Rewriting is done in such a way to form the hierarchical structure so that rule can be easily transformed to neural network.
 
-Step2: In figure 7, rules are mapped
+Step2: In figure 8, rules are mapped
 to neural network. For example, Cup node is connected to Stable node, Liftable node and OpenVessel. Stable node is connected to BottomlsFlat input feature and so on..
 
 ![](https://github.com/bits-mayank/KBANN/blob/master/ex2.jpg)
@@ -126,10 +126,12 @@ Step5: Various input features are shown in figure 7 taken from training example 
 Step6: Links are added to the nodes at level n-1 to n levels shown in fig.8
 
 Steps7: Weights are given as ‘+w’ to positive antecedents and ‘-w’ to negative antecedents and bias is given as (P-1/2)w. In figure 8, various types of line shows different weight configuration in neural network.
+ 
+After neural network creation with weights and bias. Further, refinement of neural network can be done using back propagation algorithm having cross entropy error function with regularization term.
 
 
 **Applications area:**
-KBANN has been applied in many areas such as it used in predicting the properties of alpha + beta titanium alloys [2]. In this paper, author has used knowledge based artificial neural network to predict tensile strength, yield strength, beta transus, specific heat capacity and density of titanium alloys. The neural network modelled has 10 nodes in one hidden layer and sigmoid function is used. It has also been used in medical area as a classifier for pulmonary embolism diagnosis. In this work, author has compared KBANN with other emperical learning algorithms such naive Bayes, Bayesian Belief Network, C4.5 decision tree algorithm, multilayer perceptron,  boosting & bagging. KBANN found to perform better[4]. In the paper [5], the author has used KBANN algorithm for microwave components.
+KBANN has been applied in many areas such as it used in predicting the properties of alpha + beta titanium alloys [2]. In this paper, author has used knowledge based artificial neural network to predict tensile strength, yield strength, beta transus, specific heat capacity and density of titanium alloys. The neural network modelled has 10 nodes in one hidden layer and sigmoid function is used. It has also been used in medical area as a classifier for pulmonary embolism diagnosis. In this work, author has compared KBANN with other emperical learning algorithms such naive Bayes, Bayesian Belief Network, C4.5 decision tree algorithm, multilayer perceptron,  boosting & bagging. KBANN found to perform better[4]. In the paper [5], the author has used KBANN algorithm for microwave components. For classifying promoter regions in DNA: backpropagation algorithm got error rate of 8/106 and KBANN algorithm got error rate of 4/106 [3].
 
 
 
