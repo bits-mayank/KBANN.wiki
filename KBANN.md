@@ -44,7 +44,7 @@ The rules which need to be translated to KBANN neural networks are horn clauses 
 
 Rule-to-network algorithm steps:
 
-_Step 1_. Rewrite rules so that disjuncts are expressed as a set of rules that each have only one antecedent. Here in figure 3, dotted line represents the negated antecedents and solid line un-negated antecedents. Antecedents are connected by arcs which represents cojuncts i.e. AND/OR trees.
+_Step 1_. Rewrite rules so that disjuncts are expressed as a set of rules that each have only one antecedent. Here in figure 2, dotted line represents the negated antecedents and solid line un-negated antecedents. Antecedents are connected by arcs which represents cojuncts i.e. AND/OR trees.
 
 For example: A :- E, F, G  can be writing as --> (A :- A`), (A` :- E, F, G)
 ![](https://github.com/bits-mayank/KBANN/blob/master/2.jpg)
@@ -57,7 +57,7 @@ _Step 2_. Map the rule hierarchical structure directly to the neural network.
 
 **Fig. 3** Step 2[1]
 
-_Step 3_. Figure 3 represents labelling the units to their “level.”
+_Step 3_. Figure 4 represents labelling the units to their “level.”
 
 ![](https://github.com/bits-mayank/KBANN/blob/master/4.jpg)
 
@@ -81,7 +81,7 @@ Rule-to-network translator sets the weight & bias of units for significant activ
 * For negative antecedents –w
 * Bias as (P-1/2)*w, where P is the no. +ve antecedents on a rule.
 ____
-In the example mentioned in figure 5, the +ve antecedents have weights set as w and –ve antecedents sets the weight as –w and bias is set to (3-1/2)*w = 5w/2. If B, C, D has activation approximately equal to one and E approximately equal to zero then unit A will get activated since the threshold for activation of A unit is 5w/2 and we get a total of 3w. So unit encoding conjunction rules will get active when all +ve weighted links carry a signal near 1 and all –ve weighted links get the signal near zero.
+In the example mentioned in figure 6, the +ve antecedents have weights set as w and –ve antecedents sets the weight as –w and bias is set to (3-1/2)*w = 5w/2. If B, C, D has activation approximately equal to one and E approximately equal to zero then unit A will get activated since the threshold for activation of A unit is 5w/2 and we get a total of 3w. So unit encoding conjunction rules will get active when all +ve weighted links carry a signal near 1 and all –ve weighted links get the signal near zero.
 In case of disjunctive rules, first we need to rewrite the rules as multiple rules with the same consequent and second the weights need to be set as w. Also, the bias need to be set as (½)w.
 
 ![](https://github.com/bits-mayank/KBANN/blob/master/80.jpg)
@@ -123,9 +123,9 @@ Step4: Hidden units are not required in this example so not added.
 
 Step5: Various input features are shown in figure 7 taken from training example (like Light, Expensive, HasHandle etc..). It is important to add these input features to correctly learning the concept as rule are not perfectly correct.
 
-Step6: Links are added to the nodes at level n-1 to n levels shown in fig.7
+Step6: Links are added to the nodes at level n-1 to n levels shown in fig.8
 
-Steps7: Weights are given as ‘+w’ to positive antecedents and ‘-w’ to negative antecedents and bias is given as (P-1/2)w. In figure 7, various types of line shows different weight configuration in neural network.
+Steps7: Weights are given as ‘+w’ to positive antecedents and ‘-w’ to negative antecedents and bias is given as (P-1/2)w. In figure 8, various types of line shows different weight configuration in neural network.
 
 
 **Applications area:**
