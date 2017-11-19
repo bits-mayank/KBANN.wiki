@@ -148,11 +148,11 @@ KBANN has been applied in many areas such as it used in predicting the propertie
 5.	P.M. Watson, K.C. Gupta, and R.L. Mahajan,"Development of Knowledge Based Artificial Neural Network Models for Microwave Components", IEEE MTT-S Digest, 1998
 
 
-                                                                                                  By-
-                                                                                                  Mayank Dixit,
-                                                                                                  PhD Scholar,
-                                                                                                  Bennett University,
-                                                                                                  Greater Noida, India
+                                                                  By-
+                                                                  Mayank Dixit,
+                                                                  PhD Scholar,
+                                                                  Bennett University,
+                                                                  Greater Noida, India
 
 
 
