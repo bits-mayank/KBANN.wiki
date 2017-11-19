@@ -1,4 +1,5 @@
 # Knowledge based artificial neural network (KBANN) Algorithm
+
 ## Abstract
 Hybrid learning is an area where theoretical knowledge of a domain and a set of related training examples are used to train the system for more accurate classification and better generalization. This kind of system works better because it uses two source of information which helps to cover the missing information in one source from other. In this way, system learns better than other systems which work with only one source of information. In this work, KBANN is one such an algorithm described in detail along with an example, which follows hybrid learning approach, it map domain theories to neural network and refine it using a learning algorithm. 
 
@@ -145,6 +146,16 @@ KBANN has been applied in many areas such as it used in predicting the propertie
 4.	G. Serpen∗, D.K. Tekkedil, M. Orra,"Aknowledge-based artificial neural network classifier for pulmonary embolism diagnosis", Elsevier Computers in Biology and Medicine 38 (2008) 204 – 220
 
 5.	P.M. Watson, K.C. Gupta, and R.L. Mahajan,"Development of Knowledge Based Artificial Neural Network Models for Microwave Components", IEEE MTT-S Digest, 1998
+
+
+                                                                                                  By-
+                                                                                                  Mayank Dixit,
+                                                                                                  PhD Scholar,
+                                                                                                  Bennett University,
+                                                                                                  Greater Noida, India
+
+
+
 
 
 
